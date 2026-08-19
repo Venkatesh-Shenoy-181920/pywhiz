@@ -45,4 +45,11 @@ def even_count(num):
             count+=1
     return count
 
-
+def check_palindrome(text):
+    '''Checks if the given string is a palindrome or not.'''
+    text = text.lower()
+    new_text = text[::-1]
+    if text == new_text:
+        return "The given string is a palindrome."
+    else:
+        return "The given string is not a palindrome."
